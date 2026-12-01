@@ -1,0 +1,89 @@
+html:root {
+  --beizhi-ink: #1c2b43;
+  --beizhi-review-surface: #edf3fa;
+  --beizhi-review-border: #cedbeb;
+  --kb-primary-50: #edf2fa;
+  --kb-primary-100: #dce8fa;
+  --kb-primary-200: #c4d6f0;
+  --kb-primary-300: #9abcf5;
+  --kb-primary-500: #416daa;
+  --kb-primary-600: #315b96;
+  --kb-primary-700: #274678;
+  --kb-primary-800: #223859;
+  --kb-neutral-900: var(--beizhi-ink);
+}
+
+html .kb-top-brand-icon,
+html .kb-admin-brand-icon,
+html .kb-sidebar-logo,
+html .kb-login-logo,
+
+html .kb-login-brand-icon {
+  background: url("../assets/beizhi-mark.svg") center / contain no-repeat;
+  box-shadow: none;
+}
+
+html .kb-login-hero {
+  background: var(--beizhi-ink);
+}
+
+html .kb-login-hero::before,
+html .kb-login-hero::after {
+  display: none;
+}
+
+html .kb-hero:has(.kb-review-sample) {
+  background: var(--beizhi-review-surface);
+  border-color: var(--beizhi-review-border);
+}
+
+.kb-review-sample {
+  align-self: center;
+  margin: 0;
+  padding: clamp(16px, 3vw, 32px);
+  border: 1px solid var(--beizhi-review-border);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--beizhi-ink);
+}
+
+.kb-review-sample figcaption {
+  color: var(--kb-primary-700);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.kb-review-sample dl {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 12px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--beizhi-review-border);
+  font-size: 0.9375rem;
+  line-height: 1.55;
+}
+
+.kb-review-sample dt {
+  color: var(--kb-primary-700);
+  font-weight: 600;
+}
+
+.kb-review-sample dd {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  html .kb-top-brand {
+    gap: 8px;
+  }
+
+  html .kb-top-brand-text {
+    display: flex;
+    white-space: nowrap;
+  }
+
+  html .kb-top-brand-tag {
+    display: none;
+  }
+}

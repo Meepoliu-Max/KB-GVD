@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>知序 KBRefiner - 任务已完成</title>
+    <title>备知 - 任务已完成</title>
     <link rel="stylesheet" href="/static/css/task-layout.css">
     <style id="theme-vars">
-/* 知序 KBRefiner — 产品前端设计系统 */
+/* 备知 — 产品前端设计系统 */
 
 :root {
   /* ===== 品牌主色阶（单一主色） ===== */
@@ -523,6 +523,8 @@ a:hover {
         background-color: currentColor;
       }
     </style>
+    <link rel="icon" href="/static/assets/beizhi-mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/static/css/brand.css">
 </head>
 <body class="min-h-screen font-sans antialiased">
     <div class="kb-toast" role="status" aria-live="polite" aria-atomic="true">
@@ -531,7 +533,7 @@ a:hover {
       </div>
       <div class="kb-toast-body">
         <div class="kb-toast-title">任务已完成</div>
-        <div class="kb-toast-desc">KBRefiner_产品手册_v3.pdf 已成功处理并导出。</div>
+        <div class="kb-toast-desc">产品手册_v3.pdf 已成功处理并导出。</div>
       </div>
       <a class="kb-toast-link" href="#">查看报告</a>
       <button class="kb-toast-close" type="button" aria-label="关闭通知" data-dom-id="toast-close">
@@ -542,11 +544,11 @@ a:hover {
     <div class="kb-app">
       <header class="kb-top-header">
         <div class="kb-top-header-left">
-          <a class="kb-top-brand" href="/task-list">
-            <div class="kb-top-brand-icon">知序</div>
+          <a class="kb-top-brand" href="/task-list" aria-label="备知 · 任务列表">
+            <div class="kb-top-brand-icon" aria-hidden="true"></div>
             <div class="kb-top-brand-text">
-              <span class="kb-top-brand-name">KBRefiner</span>
-              <span class="kb-top-brand-tag">RAG 知识库质检车间</span>
+              <span class="kb-top-brand-name">备知</span>
+              <span class="kb-top-brand-tag">知识库校阅工作台</span>
             </div>
           </a>
           <a class="kb-top-back" data-dom-id="btn-back-to-list" href="/task-list">

@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>知序 KBRefiner - 任务列表</title>
+    <title>备知 - 任务列表</title>
     <link rel="stylesheet" href="/static/css/task-layout.css">
     <style id="theme-vars">
-/* 知序 KBRefiner — 产品前端设计系统 */
+/* 备知 — 产品前端设计系统 */
 
 :root {
   /* ===== 品牌主色阶（单一主色） ===== */
@@ -354,16 +354,18 @@ a:hover { color: var(--kb-primary-700); }
       .text-ring { color: var(--kb-ring); }
       .border-ring { border-color: var(--kb-ring); }
     </style>
+    <link rel="icon" href="/static/assets/beizhi-mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/static/css/brand.css">
 </head>
 <body class="min-h-screen font-sans antialiased">
     <div class="kb-app">
       <header class="kb-top-header">
         <div class="kb-top-header-left">
-          <a class="kb-top-brand" href="/task-list">
-            <div class="kb-top-brand-icon">知序</div>
+          <a class="kb-top-brand" href="/task-list" aria-label="备知 · 任务列表">
+            <div class="kb-top-brand-icon" aria-hidden="true"></div>
             <div class="kb-top-brand-text">
-              <span class="kb-top-brand-name">KBRefiner</span>
-              <span class="kb-top-brand-tag">RAG 知识库质检车间</span>
+              <span class="kb-top-brand-name">备知</span>
+              <span class="kb-top-brand-tag">知识库校阅工作台</span>
             </div>
           </a>
         </div>
@@ -389,14 +391,8 @@ a:hover { color: var(--kb-primary-700); }
           <section class="kb-hero" aria-labelledby="hero-title">
             <div class="kb-hero-body">
               <div class="kb-hero-text">
-                <span class="kb-hero-eyebrow">知序 KBRefiner</span>
-                <h1 id="hero-title">让 RAG 知识库更干净、更可靠</h1>
-                <p class="kb-hero-desc">KBRefiner 是一条面向 RAG 场景的文档质检流水线：自动解析、智能清洗、结构化分块、QA 对生成与敏感信息检测，帮助团队把原始文档转化为高质量、可检索、可落地的知识资产。</p>
-                <ul class="kb-hero-features">
-                  <li><i data-lucide="check-circle-2" class="kb-hero-icon"></i><span><strong>四段式流水线</strong>：Clean → Chunk → QA → Tag 全链路处理</span></li>
-                  <li><i data-lucide="check-circle-2" class="kb-hero-icon"></i><span><strong>LLM 深度质检</strong>：基于 DeepSeek 的清洗、纠错与标签推理</span></li>
-                  <li><i data-lucide="check-circle-2" class="kb-hero-icon"></i><span><strong>断点可恢复</strong>：阶段校验、重试与并行执行，任务可控可追溯</span></li>
-                </ul>
+                <h1 id="hero-title">把业务文档整理成可复核的 AI 问答</h1>
+                <p class="kb-hero-desc">上传业务文档，查看生成的问答和质检结果，再按扣子或 Dify 的导入格式导出。</p>
                 <div class="kb-hero-actions">
                   <button class="kb-btn kb-btn-primary" type="button" data-dom-id="btn-new-task">
                     <i data-lucide="plus" style="width:16px;height:16px;"></i>新建任务
@@ -404,9 +400,14 @@ a:hover { color: var(--kb-primary-700); }
                   <a class="kb-btn kb-btn-secondary" href="#task-list">查看任务</a>
                 </div>
               </div>
-              <div class="kb-hero-image">
-                <img src="/static/assets/kbrefiner-hero.jpg" alt="KBRefiner RAG 文档处理流程等距插图" loading="eager">
-              </div>
+              <figure class="kb-review-sample">
+                <figcaption>问答校阅示例</figcaption>
+                <dl>
+                  <dt>原文</dt><dd>员工应在出差结束后 10 个工作日内提交报销。</dd>
+                  <dt>问题</dt><dd>出差回来后多久要提交报销？</dd>
+                  <dt>答案</dt><dd>出差结束后 10 个工作日内。</dd>
+                </dl>
+              </figure>
             </div>
           </section>
 
@@ -491,7 +492,7 @@ a:hover { color: var(--kb-primary-700); }
                     <td>
                       <div class="kb-task-name">
                         <i data-lucide="file-text" class="kb-task-icon"></i>
-                        <span class="kb-font-semibold kb-truncate">KBRefiner_产品手册_v3.pdf</span>
+                        <span class="kb-font-semibold kb-truncate">产品手册_v3.pdf</span>
                       </div>
                     </td>
                     <td>12</td>
@@ -568,7 +569,7 @@ a:hover { color: var(--kb-primary-700); }
                   <div class="kb-task-card-head">
                     <div class="kb-task-name">
                       <i data-lucide="file-text" class="kb-task-icon"></i>
-                      <span class="kb-font-semibold kb-truncate">KBRefiner_产品手册_v3.pdf</span>
+                      <span class="kb-font-semibold kb-truncate">产品手册_v3.pdf</span>
                     </div>
                     <span class="kb-status kb-status-running">运行中</span>
                   </div>
@@ -1064,56 +1065,9 @@ a:hover { color: var(--kb-primary-700); }
       padding: var(--kb-space-10) var(--kb-space-8);
     }
     .kb-hero-text { min-width: 0; }
-    .kb-hero-eyebrow {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--kb-primary-700);
-      background: var(--kb-primary-100);
-      padding: 4px 10px;
-      border-radius: 9999px;
-      margin-bottom: var(--kb-space-4);
-    }
     .kb-hero h1 { font-size: 2.25rem; margin-bottom: var(--kb-space-4); }
     .kb-hero-desc { font-size: 1rem; max-width: 560px; margin-bottom: var(--kb-space-5); }
-    .kb-hero-features {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: var(--kb-space-3);
-      margin-bottom: var(--kb-space-6);
-    }
-    .kb-hero-features li {
-      display: flex;
-      align-items: flex-start;
-      gap: var(--kb-space-3);
-      font-size: 0.9375rem;
-      color: var(--kb-neutral-700);
-    }
-    .kb-hero-icon {
-      width: 18px;
-      height: 18px;
-      color: var(--kb-state-success);
-      flex-shrink: 0;
-      margin-top: 2px;
-    }
     .kb-hero-actions { display: flex; gap: var(--kb-space-3); flex-wrap: wrap; }
-    .kb-hero-image {
-      border-radius: var(--kb-radius-large);
-      overflow: hidden;
-      box-shadow: var(--kb-shadow-lg);
-      background: var(--kb-neutral-100);
-      min-height: 220px;
-    }
-    .kb-hero-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
     /* Stats */
     .kb-stats-row {
       display: grid;
@@ -1221,7 +1175,6 @@ a:hover { color: var(--kb-primary-700); }
     }
     .kb-task-card-foot { margin-top: var(--kb-space-4); }
 
-    .kb-hero-icon,
     .kb-task-icon { width: 18px !important; height: 18px !important; }
     .kb-search-icon { width: 16px !important; height: 16px !important; }
     .kb-hero-actions i svg,
@@ -1230,7 +1183,6 @@ a:hover { color: var(--kb-primary-700); }
 
     @media (max-width: 1024px) {
       .kb-hero-body { grid-template-columns: 1fr; }
-      .kb-hero-image { max-height: 260px; }
       .kb-stats-row { grid-template-columns: repeat(2, 1fr); }
       .kb-filters { width: 100%; }
       .kb-search-input { flex: 1; width: auto; }

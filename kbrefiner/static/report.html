@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>知序 KBRefiner - 质检报告</title>
+    <title>备知 - 质检报告</title>
     <link rel="stylesheet" href="/static/css/task-layout.css">
     <style id="theme-vars">
-/* 知序 KBRefiner — 产品前端设计系统 */
+/* 备知 — 产品前端设计系统 */
 :root {
   --kb-primary-50: #eff6ff;
   --kb-primary-100: #dbeafe;
@@ -163,16 +163,18 @@ a:hover { color: var(--kb-primary-700); }
   }
   @layer base { body { background: var(--kb-background); color: var(--kb-foreground); } }
     </style>
+    <link rel="icon" href="/static/assets/beizhi-mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/static/css/brand.css">
 </head>
 <body class="min-h-screen font-sans antialiased">
     <div class="kb-app">
       <header class="kb-top-header">
         <div class="kb-top-header-left">
-          <a class="kb-top-brand" href="/task-list">
-            <div class="kb-top-brand-icon">知序</div>
+          <a class="kb-top-brand" href="/task-list" aria-label="备知 · 任务列表">
+            <div class="kb-top-brand-icon" aria-hidden="true"></div>
             <div class="kb-top-brand-text">
-              <span class="kb-top-brand-name">KBRefiner</span>
-              <span class="kb-top-brand-tag">RAG 知识库质检车间</span>
+              <span class="kb-top-brand-name">备知</span>
+              <span class="kb-top-brand-tag">知识库校阅工作台</span>
             </div>
           </a>
           <a class="kb-top-back" data-dom-id="btn-back" href="/task-list">

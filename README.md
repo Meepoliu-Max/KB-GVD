@@ -1,4 +1,4 @@
-# KBRefiner
+# KBRefiner (备知)
 
 **A four-stage RAG precision-refinement engine:** **`Clean → Chunk → QA → Tag`**
 

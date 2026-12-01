@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>登录 - KBRefiner</title>
+    <title>登录 - 备知</title>
     <style id="theme-vars">
-/* 知序 KBRefiner — 产品前端设计系统 */
+/* 备知 — 产品前端设计系统 */
 
 :root {
   /* ===== 品牌主色阶（单一主色） ===== */
@@ -353,17 +353,19 @@ a:hover { color: var(--kb-primary-700); }
       .text-ring { color: var(--kb-ring); }
       .border-ring { border-color: var(--kb-ring); }
     </style>
+    <link rel="icon" href="/static/assets/beizhi-mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/static/css/brand.css">
 </head>
 <body class="min-h-screen font-sans antialiased">
     <div class="kb-login-layout">
       <!-- 左侧品牌展示区 -->
-      <aside class="kb-login-hero" aria-label="KBRefiner 品牌介绍">
+      <aside class="kb-login-hero" aria-label="备知品牌介绍">
         <div class="kb-login-hero-inner">
           <div class="kb-login-brand">
-            <div class="kb-login-brand-icon">知序</div>
+            <div class="kb-login-brand-icon" aria-hidden="true"></div>
             <div class="kb-login-brand-text">
-              <span class="kb-login-brand-name">KBRefiner</span>
-              <span class="kb-login-brand-tag">RAG 知识库质检车间</span>
+              <span class="kb-login-brand-name">备知</span>
+              <span class="kb-login-brand-tag">知识库校阅工作台</span>
             </div>
           </div>
 
@@ -426,15 +428,15 @@ a:hover { color: var(--kb-primary-700); }
           <ul class="kb-login-features">
             <li>
               <i data-lucide="check-circle-2" class="kb-login-feature-icon"></i>
-              <span>四段式流水线：清洗 → 分块 → QA → 智能打标</span>
+              <span>把业务文档整理成可复核的 AI 问答</span>
             </li>
             <li>
               <i data-lucide="check-circle-2" class="kb-login-feature-icon"></i>
-              <span>四维自动打标：受众、业务模块、知识类型、时效性</span>
+              <span>查看分块、问答和质检结果</span>
             </li>
             <li>
               <i data-lucide="check-circle-2" class="kb-login-feature-icon"></i>
-              <span>标签赋能 RAG：检索命中更准，知识可运营可追溯</span>
+              <span>支持扣子、Dify 导入格式，并提供 JSON、Markdown 等通用导出格式</span>
             </li>
           </ul>
         </div>
@@ -444,13 +446,13 @@ a:hover { color: var(--kb-primary-700); }
       <main class="kb-login-main" aria-labelledby="login-title">
         <!-- 移动端品牌头（仅 ≤768px 显示） -->
         <div class="kb-login-mobile-brand">
-          <div class="kb-login-brand-icon kb-login-brand-icon-sm">知序</div>
-          <span class="kb-login-mobile-brand-name">KBRefiner</span>
+          <div class="kb-login-brand-icon kb-login-brand-icon-sm" aria-hidden="true"></div>
+          <span class="kb-login-mobile-brand-name">备知</span>
         </div>
 
         <div class="kb-login-form-wrap">
           <h1 id="login-title" class="kb-login-title">欢迎回来</h1>
-          <p class="kb-login-subtitle">登录以继续使用 KBRefiner</p>
+          <p class="kb-login-subtitle">登录以继续使用备知</p>
 
           <div class="kb-login-card">
             <!-- 邮箱输入 -->
@@ -513,7 +515,7 @@ a:hover { color: var(--kb-primary-700); }
           </p>
 
           <!-- 版权声明 -->
-          <p class="kb-login-copyright">© 2026 知序 KBRefiner</p>
+          <p class="kb-login-copyright">© 2026 备知</p>
         </div>
       </main>
     </div>
